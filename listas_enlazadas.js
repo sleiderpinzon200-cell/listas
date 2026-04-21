@@ -72,3 +72,12 @@ paises.agregar("Mexico");
 paises.agregar("Peru");
 
 paises.mostrar();
+console.log("-------------------");
+//modificar
+paises.modificar("Mexico","Argentina");
+paises.mostrar();
+console.log("-------------------");
+//eliminar
+paises.eliminar("Peru");
+paises.mostrar();
+console.log("-------------------");
